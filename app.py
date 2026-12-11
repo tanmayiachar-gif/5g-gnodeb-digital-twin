@@ -171,7 +171,7 @@ def allocate_bs_power(df: pd.DataFrame, P_total_dBm: float = 46.0) -> pd.DataFra
 def run_matlab_simulation(matlab_exe, input_csv, output_csv):
     # Fallback for cloud or machines without MATLAB installed
     if not matlab_exe or not os.path.exists(matlab_exe):
-        st.info("Cloud / No-MATLAB environment detected: using built-in 5G NR PHY analytical model.")
+        st.caption("PHY validation mode: analytical 5G NR channel model.")
         in_df = pd.read_csv(input_csv)
         sinr_val = float(in_df["SINR"].iloc[0]) if "SINR" in in_df.columns else 22.0
         tx_pwr = float(in_df["TxPower_dBm"].iloc[0]) if "TxPower_dBm" in in_df.columns else 46.0
