@@ -1,0 +1,451 @@
+0,LTE/5G UE Category (Input 2),Technology Supported (Input 3),Day (Input4),Time (Input 5),QCI (Input 6),Packet Loss Rate (Reliability),Packet Delay Budget (Latency),Slice Type (Output)
+Smartphone,9,LTE/5G,Thursday,21,1,0.01,<50ms,eMBB
+Smartphone,8,LTE/5G,Monday,6,8,0.001,<10ms,eMBB
+Smartphone,17,LTE/5G,Wednesday,15,66,0.01,<50ms,eMBB
+Smartphone,14,LTE/5G,Monday,2,2,0.001,<10ms,eMBB
+AR/VR/Gaming,15,LTE/5G,Sunday,10,2,0.001,<50ms,eMBB
+AR/VR/Gaming,4,LTE/5G,Monday,16,4,0.001,<50ms,eMBB
+Smartphone,1,LTE/5G,Wednesday,2,9,0.001,<10ms,eMBB
+Smartphone,3,LTE/5G,Tuesday,8,6,0.001,<10ms,eMBB
+Smartphone,20,LTE/5G,Friday,9,4,0.001,<10ms,eMBB
+AR/VR/Gaming,1,LTE/5G,Tuesday,23,6,0.001,<50ms,eMBB
+Smartphone,11,LTE/5G,Friday,1,6,0.001,<10ms,eMBB
+Smartphone,11,LTE/5G,Tuesday,22,69,0.01,<50ms,eMBB
+Smartphone,2,LTE/5G,Tuesday,4,7,0.001,<10ms,eMBB
+Smartphone,14,LTE/5G,Wednesday,13,2,0.01,<50ms,eMBB
+Smartphone,20,LTE/5G,Saturday,15,4,0.001,<10ms,eMBB
+Smartphone,19,LTE/5G,Saturday,20,9,0.001,<10ms,eMBB
+Smartphone,1,LTE/5G,Saturday,9,3,0.001,<10ms,eMBB
+AR/VR/Gaming,17,LTE/5G,Sunday,16,69,0.001,<50ms,eMBB
+Smartphone,2,LTE/5G,Sunday,14,70,0.01,<50ms,eMBB
+Smartphone,5,LTE/5G,Tuesday,4,1,0.001,<10ms,eMBB
+Smartphone,16,LTE/5G,Wednesday,8,2,0.001,<10ms,eMBB
+Smartphone,15,LTE/5G,Saturday,20,1,0.01,<50ms,eMBB
+Smartphone,9,LTE/5G,Wednesday,7,69,0.001,<10ms,eMBB
+Smartphone,2,LTE/5G,Friday,2,7,0.01,<50ms,eMBB
+AR/VR/Gaming,1,LTE/5G,Tuesday,14,7,0.001,<50ms,eMBB
+Smartphone,17,LTE/5G,Sunday,5,2,0.001,<10ms,eMBB
+Smartphone,10,LTE/5G,Monday,14,70,0.01,<50ms,eMBB
+AR/VR/Gaming,20,LTE/5G,Thursday,12,4,0.001,<50ms,eMBB
+Smartphone,2,LTE/5G,Saturday,3,4,0.01,<50ms,eMBB
+Smartphone,19,LTE/5G,Friday,17,66,0.001,<10ms,eMBB
+AR/VR/Gaming,7,LTE/5G,Thursday,11,9,0.001,<50ms,eMBB
+Smartphone,15,LTE/5G,Thursday,16,8,0.001,<10ms,eMBB
+Smartphone,15,LTE/5G,Tuesday,15,69,0.001,<10ms,eMBB
+Smartphone,19,LTE/5G,Saturday,18,70,0.01,<50ms,eMBB
+Smartphone,17,LTE/5G,Friday,11,65,0.001,<10ms,eMBB
+Smartphone,17,LTE/5G,Sunday,18,7,0.001,<10ms,eMBB
+AR/VR/Gaming,14,LTE/5G,Wednesday,6,65,0.001,<50ms,eMBB
+Smartphone,4,LTE/5G,Thursday,14,69,0.001,<10ms,eMBB
+Smartphone,13,LTE/5G,Friday,20,6,0.01,<50ms,eMBB
+Smartphone,13,LTE/5G,Friday,17,5,0.01,<50ms,eMBB
+Smartphone,15,LTE/5G,Monday,5,69,0.001,<10ms,eMBB
+Smartphone,11,LTE/5G,Friday,22,66,0.01,<50ms,eMBB
+Smartphone,13,LTE/5G,Monday,6,70,0.01,<50ms,eMBB
+Smartphone,3,LTE/5G,Monday,13,5,0.001,<10ms,eMBB
+Smartphone,20,LTE/5G,Monday,14,5,0.01,<50ms,eMBB
+Smartphone,7,LTE/5G,Saturday,21,1,0.001,<10ms,eMBB
+Smartphone,12,LTE/5G,Friday,13,9,0.01,<50ms,eMBB
+AR/VR/Gaming,7,LTE/5G,Wednesday,10,6,0.001,<50ms,eMBB
+AR/VR/Gaming,13,LTE/5G,Saturday,21,66,0.001,<50ms,eMBB
+Smartphone,8,LTE/5G,Friday,10,6,0.001,<10ms,eMBB
+Smartphone,12,LTE/5G,Friday,16,66,0.001,<10ms,eMBB
+Smartphone,11,LTE/5G,Saturday,17,69,0.001,<10ms,eMBB
+Smartphone,9,LTE/5G,Tuesday,7,9,0.001,<10ms,eMBB
+Smartphone,11,LTE/5G,Saturday,6,4,0.01,<50ms,eMBB
+Smartphone,1,LTE/5G,Tuesday,20,65,0.01,<50ms,eMBB
+AR/VR/Gaming,13,LTE/5G,Thursday,2,6,0.001,<50ms,eMBB
+Smartphone,7,LTE/5G,Friday,15,9,0.01,<50ms,eMBB
+AR/VR/Gaming,9,LTE/5G,Saturday,21,5,0.001,<50ms,eMBB
+AR/VR/Gaming,17,LTE/5G,Friday,17,8,0.001,<50ms,eMBB
+AR/VR/Gaming,20,LTE/5G,Sunday,15,70,0.001,<50ms,eMBB
+Smartphone,14,LTE/5G,Saturday,13,4,0.01,<50ms,eMBB
+AR/VR/Gaming,8,LTE/5G,Monday,13,66,0.001,<50ms,eMBB
+Smartphone,1,LTE/5G,Saturday,13,66,0.01,<50ms,eMBB
+AR/VR/Gaming,2,LTE/5G,Monday,15,2,0.001,<50ms,eMBB
+Smartphone,10,LTE/5G,Tuesday,7,4,0.01,<50ms,eMBB
+Smartphone,13,LTE/5G,Thursday,18,6,0.01,<50ms,eMBB
+Smartphone,10,LTE/5G,Friday,18,70,0.01,<50ms,eMBB
+Smartphone,15,LTE/5G,Wednesday,3,9,0.01,<50ms,eMBB
+Smartphone,9,LTE/5G,Sunday,8,70,0.001,<10ms,eMBB
+Smartphone,3,LTE/5G,Tuesday,7,66,0.01,<50ms,eMBB
+Smartphone,11,LTE/5G,Thursday,15,8,0.01,<50ms,eMBB
+Smartphone,12,LTE/5G,Wednesday,23,4,0.01,<50ms,eMBB
+Smartphone,15,LTE/5G,Friday,11,66,0.01,<50ms,eMBB
+Smartphone,12,LTE/5G,Friday,12,1,0.001,<10ms,eMBB
+Smartphone,1,LTE/5G,Thursday,22,5,0.01,<50ms,eMBB
+Smartphone,5,LTE/5G,Wednesday,5,5,0.001,<10ms,eMBB
+Smartphone,6,LTE/5G,Sunday,8,2,0.01,<50ms,eMBB
+AR/VR/Gaming,14,LTE/5G,Wednesday,7,4,0.001,<50ms,eMBB
+AR/VR/Gaming,8,LTE/5G,Thursday,21,70,0.001,<50ms,eMBB
+Smartphone,7,LTE/5G,Sunday,9,65,0.01,<50ms,eMBB
+Smartphone,13,LTE/5G,Thursday,13,66,0.01,<50ms,eMBB
+Smartphone,7,LTE/5G,Friday,11,3,0.001,<10ms,eMBB
+Smartphone,17,LTE/5G,Tuesday,20,66,0.001,<10ms,eMBB
+Smartphone,13,LTE/5G,Wednesday,13,2,0.01,<50ms,eMBB
+Smartphone,16,LTE/5G,Monday,1,70,0.001,<10ms,eMBB
+AR/VR/Gaming,2,LTE/5G,Tuesday,17,69,0.001,<50ms,eMBB
+Smartphone,16,LTE/5G,Friday,13,6,0.01,<50ms,eMBB
+Smartphone,15,LTE/5G,Friday,7,69,0.01,<50ms,eMBB
+Smartphone,5,LTE/5G,Wednesday,6,1,0.001,<10ms,eMBB
+AR/VR/Gaming,5,LTE/5G,Sunday,22,8,0.001,<50ms,eMBB
+Smartphone,4,LTE/5G,Tuesday,18,5,0.001,<10ms,eMBB
+AR/VR/Gaming,5,LTE/5G,Sunday,15,70,0.001,<50ms,eMBB
+AR/VR/Gaming,2,LTE/5G,Tuesday,4,65,0.001,<50ms,eMBB
+Smartphone,20,LTE/5G,Wednesday,10,6,0.001,<10ms,eMBB
+AR/VR/Gaming,18,LTE/5G,Monday,19,70,0.001,<50ms,eMBB
+AR/VR/Gaming,17,LTE/5G,Sunday,11,5,0.001,<50ms,eMBB
+AR/VR/Gaming,4,LTE/5G,Saturday,2,4,0.001,<50ms,eMBB
+Smartphone,5,LTE/5G,Wednesday,21,6,0.001,<10ms,eMBB
+Smartphone,8,LTE/5G,Friday,10,9,0.01,<50ms,eMBB
+Smartphone,3,LTE/5G,Sunday,22,8,0.001,<10ms,eMBB
+AR/VR/Gaming,9,LTE/5G,Saturday,12,8,0.001,<50ms,eMBB
+Smartphone,2,LTE/5G,Wednesday,9,70,0.01,<50ms,eMBB
+Smartphone,20,LTE/5G,Monday,23,65,0.001,<10ms,eMBB
+Smartphone,13,LTE/5G,Wednesday,8,66,0.001,<10ms,eMBB
+Smartphone,12,LTE/5G,Sunday,12,1,0.001,<10ms,eMBB
+Smartphone,8,LTE/5G,Wednesday,9,3,0.01,<50ms,eMBB
+Smartphone,16,LTE/5G,Friday,6,4,0.01,<50ms,eMBB
+Smartphone,19,LTE/5G,Sunday,9,70,0.001,<10ms,eMBB
+Smartphone,12,LTE/5G,Monday,9,2,0.001,<10ms,eMBB
+Smartphone,10,LTE/5G,Tuesday,3,2,0.001,<10ms,eMBB
+AR/VR/Gaming,6,LTE/5G,Tuesday,11,70,0.001,<50ms,eMBB
+Smartphone,9,LTE/5G,Monday,18,7,0.001,<10ms,eMBB
+Smartphone,19,LTE/5G,Monday,4,1,0.001,<10ms,eMBB
+Smartphone,2,LTE/5G,Monday,17,3,0.001,<10ms,eMBB
+AR/VR/Gaming,12,LTE/5G,Tuesday,8,6,0.001,<50ms,eMBB
+Smartphone,15,LTE/5G,Tuesday,19,4,0.001,<10ms,eMBB
+Smartphone,19,LTE/5G,Tuesday,5,7,0.01,<50ms,eMBB
+Smartphone,1,LTE/5G,Sunday,4,7,0.01,<50ms,eMBB
+AR/VR/Gaming,15,LTE/5G,Thursday,17,66,0.001,<50ms,eMBB
+AR/VR/Gaming,4,LTE/5G,Tuesday,12,8,0.001,<50ms,eMBB
+Smartphone,11,LTE/5G,Monday,21,65,0.01,<50ms,eMBB
+Smartphone,11,LTE/5G,Saturday,6,5,0.01,<50ms,eMBB
+Smartphone,14,LTE/5G,Monday,11,69,0.001,<10ms,eMBB
+AR/VR/Gaming,14,LTE/5G,Tuesday,5,4,0.001,<50ms,eMBB
+Smartphone,20,LTE/5G,Sunday,11,6,0.01,<50ms,eMBB
+AR/VR/Gaming,3,LTE/5G,Monday,6,7,0.001,<50ms,eMBB
+Smartphone,2,LTE/5G,Thursday,23,5,0.001,<10ms,eMBB
+Smartphone,20,LTE/5G,Monday,12,2,0.001,<10ms,eMBB
+Smartphone,1,LTE/5G,Wednesday,4,1,0.001,<10ms,eMBB
+AR/VR/Gaming,19,LTE/5G,Thursday,8,7,0.001,<50ms,eMBB
+Smartphone,16,LTE/5G,Friday,3,5,0.001,<10ms,eMBB
+Smartphone,7,LTE/5G,Monday,16,65,0.001,<10ms,eMBB
+Smartphone,9,LTE/5G,Friday,20,69,0.01,<50ms,eMBB
+AR/VR/Gaming,11,LTE/5G,Wednesday,13,66,0.001,<50ms,eMBB
+AR/VR/Gaming,7,LTE/5G,Friday,8,69,0.001,<50ms,eMBB
+Smartphone,6,LTE/5G,Tuesday,12,70,0.001,<10ms,eMBB
+Smartphone,1,LTE/5G,Wednesday,6,69,0.01,<50ms,eMBB
+AR/VR/Gaming,6,LTE/5G,Thursday,16,70,0.001,<50ms,eMBB
+Smartphone,20,LTE/5G,Tuesday,5,9,0.001,<10ms,eMBB
+Smartphone,16,LTE/5G,Wednesday,23,1,0.001,<10ms,eMBB
+Smartphone,3,LTE/5G,Tuesday,3,65,0.01,<50ms,eMBB
+AR/VR/Gaming,18,LTE/5G,Saturday,6,66,0.001,<50ms,eMBB
+Smartphone,20,LTE/5G,Thursday,4,2,0.001,<10ms,eMBB
+AR/VR/Gaming,20,LTE/5G,Thursday,10,65,0.001,<50ms,eMBB
+Smartphone,2,LTE/5G,Sunday,9,65,0.01,<50ms,eMBB
+AR/VR/Gaming,3,LTE/5G,Monday,11,69,0.001,<50ms,eMBB
+Smartphone,17,LTE/5G,Wednesday,3,69,0.01,<50ms,eMBB
+Smartphone,5,LTE/5G,Friday,15,9,0.01,<50ms,eMBB
+Smartphone,7,LTE/5G,Monday,4,65,0.01,<50ms,eMBB
+Smartphone,11,LTE/5G,Thursday,22,1,0.01,<50ms,eMBB
+IoT Devices,16,"IoT (LTE-M, NB-IoT)",Saturday,23,8,0.01,<300ms,mMTC
+IoT Devices,5,"IoT (LTE-M, NB-IoT)",Saturday,20,5,0.01,<300ms,mMTC
+Smart City & Home,11,"IoT (LTE-M, NB-IoT)",Friday,10,3,0.01,<300ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Thursday,14,3,0.01,<300ms,mMTC
+Smart City & Home,1,"IoT (LTE-M, NB-IoT)",Friday,12,8,0.01,<300ms,mMTC
+IoT Devices,18,"IoT (LTE-M, NB-IoT)",Tuesday,8,7,0.01,<300ms,mMTC
+IoT Devices,13,"IoT (LTE-M, NB-IoT)",Sunday,3,8,0.01,<300ms,mMTC
+IoT Devices,4,"IoT (LTE-M, NB-IoT)",Sunday,18,2,0.01,<300ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Thursday,10,3,0.001,<50ms,mMTC
+IoT Devices,6,"IoT (LTE-M, NB-IoT)",Wednesday,20,69,0.01,<300ms,mMTC
+IoT Devices,10,"IoT (LTE-M, NB-IoT)",Tuesday,18,69,0.01,<300ms,mMTC
+IoT Devices,2,"IoT (LTE-M, NB-IoT)",Tuesday,5,65,0.01,<300ms,mMTC
+IoT Devices,16,"IoT (LTE-M, NB-IoT)",Wednesday,4,8,0.01,<300ms,mMTC
+Industry 4.0,5,"IoT (LTE-M, NB-IoT)",Tuesday,7,66,0.001,<50ms,mMTC
+IoT Devices,19,"IoT (LTE-M, NB-IoT)",Tuesday,15,7,0.01,<300ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Monday,4,69,0.01,<300ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Saturday,23,65,0.001,<50ms,mMTC
+Smart City & Home,17,"IoT (LTE-M, NB-IoT)",Saturday,7,1,0.01,<300ms,mMTC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Sunday,23,69,0.001,<50ms,mMTC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Monday,18,6,0.001,<50ms,mMTC
+IoT Devices,14,"IoT (LTE-M, NB-IoT)",Wednesday,19,7,0.01,<300ms,mMTC
+Industry 4.0,18,"IoT (LTE-M, NB-IoT)",Saturday,19,66,0.001,<50ms,mMTC
+Industry 4.0,20,"IoT (LTE-M, NB-IoT)",Friday,16,65,0.001,<50ms,mMTC
+IoT Devices,2,"IoT (LTE-M, NB-IoT)",Thursday,5,6,0.01,<300ms,mMTC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Sunday,3,66,0.001,<50ms,mMTC
+IoT Devices,1,"IoT (LTE-M, NB-IoT)",Wednesday,2,66,0.01,<300ms,mMTC
+IoT Devices,M1,"IoT (LTE-M, NB-IoT)",Friday,15,70,0.01,<300ms,mMTC
+IoT Devices,2,"IoT (LTE-M, NB-IoT)",Friday,17,70,0.01,<300ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Tuesday,5,2,0.01,<300ms,mMTC
+Industry 4.0,14,"IoT (LTE-M, NB-IoT)",Tuesday,15,6,0.001,<50ms,mMTC
+IoT Devices,20,"IoT (LTE-M, NB-IoT)",Friday,18,9,0.01,<300ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Monday,5,2,0.001,<50ms,mMTC
+IoT Devices,5,"IoT (LTE-M, NB-IoT)",Tuesday,21,1,0.01,<300ms,mMTC
+IoT Devices,9,"IoT (LTE-M, NB-IoT)",Thursday,2,8,0.01,<300ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Thursday,13,2,0.001,<50ms,mMTC
+Industry 4.0,2,"IoT (LTE-M, NB-IoT)",Thursday,1,1,0.001,<50ms,mMTC
+Industry 4.0,18,"IoT (LTE-M, NB-IoT)",Monday,23,1,0.001,<50ms,mMTC
+Smart City & Home,3,"IoT (LTE-M, NB-IoT)",Thursday,13,65,0.01,<300ms,mMTC
+Smart City & Home,15,"IoT (LTE-M, NB-IoT)",Wednesday,23,8,0.01,<300ms,mMTC
+IoT Devices,19,"IoT (LTE-M, NB-IoT)",Wednesday,6,3,0.01,<300ms,mMTC
+Smart City & Home,15,"IoT (LTE-M, NB-IoT)",Friday,18,4,0.01,<300ms,mMTC
+Industry 4.0,9,"IoT (LTE-M, NB-IoT)",Monday,8,9,0.001,<50ms,mMTC
+Industry 4.0,18,"IoT (LTE-M, NB-IoT)",Thursday,16,2,0.001,<50ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Friday,16,5,0.001,<50ms,mMTC
+IoT Devices,20,"IoT (LTE-M, NB-IoT)",Monday,14,69,0.01,<300ms,mMTC
+Smart City & Home,11,"IoT (LTE-M, NB-IoT)",Monday,17,5,0.01,<300ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Friday,4,7,0.01,<300ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Monday,3,7,0.01,<300ms,mMTC
+IoT Devices,15,"IoT (LTE-M, NB-IoT)",Saturday,17,65,0.01,<300ms,mMTC
+Industry 4.0,16,"IoT (LTE-M, NB-IoT)",Wednesday,14,5,0.001,<50ms,mMTC
+Industry 4.0,9,"IoT (LTE-M, NB-IoT)",Sunday,6,7,0.001,<50ms,mMTC
+IoT Devices,0,"IoT (LTE-M, NB-IoT)",Saturday,19,66,0.01,<300ms,mMTC
+IoT Devices,18,"IoT (LTE-M, NB-IoT)",Saturday,19,5,0.01,<300ms,mMTC
+Smart City & Home,9,"IoT (LTE-M, NB-IoT)",Saturday,12,6,0.01,<300ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Thursday,13,1,0.01,<300ms,mMTC
+Smart City & Home,11,"IoT (LTE-M, NB-IoT)",Tuesday,23,8,0.01,<300ms,mMTC
+Smart City & Home,15,"IoT (LTE-M, NB-IoT)",Tuesday,2,5,0.01,<300ms,mMTC
+Smart City & Home,18,"IoT (LTE-M, NB-IoT)",Wednesday,22,6,0.01,<300ms,mMTC
+Smart City & Home,11,"IoT (LTE-M, NB-IoT)",Monday,5,8,0.01,<300ms,mMTC
+Smart City & Home,4,"IoT (LTE-M, NB-IoT)",Monday,13,4,0.01,<300ms,mMTC
+Industry 4.0,20,"IoT (LTE-M, NB-IoT)",Monday,7,4,0.001,<50ms,mMTC
+IoT Devices,4,"IoT (LTE-M, NB-IoT)",Wednesday,8,7,0.01,<300ms,mMTC
+IoT Devices,NB-IoT,"IoT (LTE-M, NB-IoT)",Wednesday,5,4,0.01,<300ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Friday,20,2,0.01,<300ms,mMTC
+IoT Devices,2,"IoT (LTE-M, NB-IoT)",Sunday,12,9,0.01,<300ms,mMTC
+Industry 4.0,8,"IoT (LTE-M, NB-IoT)",Tuesday,9,8,0.001,<50ms,mMTC
+Industry 4.0,16,"IoT (LTE-M, NB-IoT)",Wednesday,17,4,0.001,<50ms,mMTC
+IoT Devices,6,"IoT (LTE-M, NB-IoT)",Saturday,8,3,0.01,<300ms,mMTC
+IoT Devices,11,"IoT (LTE-M, NB-IoT)",Wednesday,7,3,0.01,<300ms,mMTC
+Industry 4.0,2,"IoT (LTE-M, NB-IoT)",Tuesday,16,7,0.001,<50ms,mMTC
+Smart City & Home,2,"IoT (LTE-M, NB-IoT)",Thursday,16,65,0.01,<300ms,mMTC
+Industry 4.0,11,"IoT (LTE-M, NB-IoT)",Friday,18,70,0.001,<50ms,mMTC
+Industry 4.0,17,"IoT (LTE-M, NB-IoT)",Wednesday,9,3,0.001,<50ms,mMTC
+IoT Devices,10,"IoT (LTE-M, NB-IoT)",Monday,19,6,0.01,<300ms,mMTC
+Industry 4.0,17,"IoT (LTE-M, NB-IoT)",Sunday,21,66,0.001,<50ms,mMTC
+IoT Devices,13,"IoT (LTE-M, NB-IoT)",Monday,7,4,0.01,<300ms,mMTC
+IoT Devices,19,"IoT (LTE-M, NB-IoT)",Sunday,13,65,0.01,<300ms,mMTC
+Industry 4.0,6,"IoT (LTE-M, NB-IoT)",Monday,16,69,0.001,<50ms,mMTC
+IoT Devices,16,"IoT (LTE-M, NB-IoT)",Wednesday,3,2,0.01,<300ms,mMTC
+IoT Devices,20,"IoT (LTE-M, NB-IoT)",Wednesday,5,2,0.01,<300ms,mMTC
+IoT Devices,17,"IoT (LTE-M, NB-IoT)",Wednesday,12,3,0.01,<300ms,mMTC
+Industry 4.0,6,"IoT (LTE-M, NB-IoT)",Saturday,19,1,0.001,<50ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Wednesday,22,7,0.001,<50ms,mMTC
+Industry 4.0,19,"IoT (LTE-M, NB-IoT)",Sunday,4,7,0.001,<50ms,mMTC
+Industry 4.0,2,"IoT (LTE-M, NB-IoT)",Tuesday,17,7,0.001,<50ms,mMTC
+Smart City & Home,15,"IoT (LTE-M, NB-IoT)",Saturday,11,6,0.01,<300ms,mMTC
+IoT Devices,5,"IoT (LTE-M, NB-IoT)",Sunday,14,5,0.01,<300ms,mMTC
+Smart City & Home,7,"IoT (LTE-M, NB-IoT)",Monday,1,69,0.01,<300ms,mMTC
+Smart City & Home,7,"IoT (LTE-M, NB-IoT)",Tuesday,22,3,0.01,<300ms,mMTC
+IoT Devices,12,"IoT (LTE-M, NB-IoT)",Wednesday,3,65,0.01,<300ms,mMTC
+Industry 4.0,17,"IoT (LTE-M, NB-IoT)",Thursday,22,69,0.001,<50ms,mMTC
+Smart City & Home,12,"IoT (LTE-M, NB-IoT)",Sunday,11,69,0.01,<300ms,mMTC
+Industry 4.0,12,"IoT (LTE-M, NB-IoT)",Tuesday,19,3,0.001,<50ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Monday,14,5,0.001,<50ms,mMTC
+Smart City & Home,13,"IoT (LTE-M, NB-IoT)",Wednesday,19,7,0.01,<300ms,mMTC
+Industry 4.0,11,"IoT (LTE-M, NB-IoT)",Thursday,12,70,0.001,<50ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Monday,2,4,0.001,<50ms,mMTC
+IoT Devices,18,"IoT (LTE-M, NB-IoT)",Wednesday,6,5,0.01,<300ms,mMTC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Wednesday,5,65,0.001,<50ms,mMTC
+Smart City & Home,9,"IoT (LTE-M, NB-IoT)",Monday,11,69,0.01,<300ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Friday,18,9,0.01,<300ms,mMTC
+Smart City & Home,4,"IoT (LTE-M, NB-IoT)",Sunday,7,2,0.01,<300ms,mMTC
+Smart City & Home,16,"IoT (LTE-M, NB-IoT)",Tuesday,12,65,0.01,<300ms,mMTC
+IoT Devices,9,"IoT (LTE-M, NB-IoT)",Saturday,9,5,0.01,<300ms,mMTC
+Smart City & Home,19,"IoT (LTE-M, NB-IoT)",Tuesday,2,7,0.01,<300ms,mMTC
+Smart City & Home,11,"IoT (LTE-M, NB-IoT)",Friday,2,1,0.01,<300ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Thursday,16,8,0.001,<50ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Monday,9,4,0.001,<50ms,mMTC
+IoT Devices,NB-IoT,"IoT (LTE-M, NB-IoT)",Saturday,22,1,0.01,<300ms,mMTC
+Smart City & Home,2,"IoT (LTE-M, NB-IoT)",Wednesday,14,8,0.01,<300ms,mMTC
+IoT Devices,20,"IoT (LTE-M, NB-IoT)",Monday,13,5,0.01,<300ms,mMTC
+IoT Devices,9,"IoT (LTE-M, NB-IoT)",Sunday,9,6,0.01,<300ms,mMTC
+IoT Devices,10,"IoT (LTE-M, NB-IoT)",Sunday,22,69,0.01,<300ms,mMTC
+IoT Devices,14,"IoT (LTE-M, NB-IoT)",Friday,12,7,0.01,<300ms,mMTC
+IoT Devices,9,"IoT (LTE-M, NB-IoT)",Thursday,7,66,0.01,<300ms,mMTC
+Industry 4.0,14,"IoT (LTE-M, NB-IoT)",Saturday,22,66,0.001,<50ms,mMTC
+Smart City & Home,10,"IoT (LTE-M, NB-IoT)",Tuesday,15,7,0.01,<300ms,mMTC
+Industry 4.0,2,"IoT (LTE-M, NB-IoT)",Wednesday,10,70,0.001,<50ms,mMTC
+IoT Devices,M1,"IoT (LTE-M, NB-IoT)",Friday,20,70,0.01,<300ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Monday,7,4,0.01,<300ms,mMTC
+Smart City & Home,20,"IoT (LTE-M, NB-IoT)",Friday,15,70,0.01,<300ms,mMTC
+Industry 4.0,9,"IoT (LTE-M, NB-IoT)",Tuesday,23,66,0.001,<50ms,mMTC
+IoT Devices,0,"IoT (LTE-M, NB-IoT)",Saturday,2,1,0.01,<300ms,mMTC
+Smart City & Home,3,"IoT (LTE-M, NB-IoT)",Saturday,9,1,0.01,<300ms,mMTC
+IoT Devices,5,"IoT (LTE-M, NB-IoT)",Thursday,12,5,0.01,<300ms,mMTC
+Industry 4.0,18,"IoT (LTE-M, NB-IoT)",Tuesday,18,65,0.001,<50ms,mMTC
+Smart City & Home,16,"IoT (LTE-M, NB-IoT)",Saturday,8,3,0.01,<300ms,mMTC
+Smart City & Home,17,"IoT (LTE-M, NB-IoT)",Thursday,16,1,0.01,<300ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Wednesday,6,4,0.001,<50ms,mMTC
+Smart City & Home,14,"IoT (LTE-M, NB-IoT)",Tuesday,8,2,0.01,<300ms,mMTC
+Smart City & Home,15,"IoT (LTE-M, NB-IoT)",Monday,22,6,0.01,<300ms,mMTC
+IoT Devices,4,"IoT (LTE-M, NB-IoT)",Tuesday,18,66,0.01,<300ms,mMTC
+IoT Devices,2,"IoT (LTE-M, NB-IoT)",Friday,15,70,0.01,<300ms,mMTC
+Smart City & Home,16,"IoT (LTE-M, NB-IoT)",Thursday,23,9,0.01,<300ms,mMTC
+Industry 4.0,19,"IoT (LTE-M, NB-IoT)",Wednesday,13,69,0.001,<50ms,mMTC
+Industry 4.0,12,"IoT (LTE-M, NB-IoT)",Wednesday,17,4,0.001,<50ms,mMTC
+Industry 4.0,12,"IoT (LTE-M, NB-IoT)",Sunday,14,2,0.001,<50ms,mMTC
+Smart City & Home,4,"IoT (LTE-M, NB-IoT)",Monday,7,1,0.01,<300ms,mMTC
+IoT Devices,18,"IoT (LTE-M, NB-IoT)",Saturday,23,3,0.01,<300ms,mMTC
+IoT Devices,20,"IoT (LTE-M, NB-IoT)",Thursday,22,3,0.01,<300ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Thursday,12,5,0.01,<300ms,mMTC
+Industry 4.0,1,"IoT (LTE-M, NB-IoT)",Wednesday,20,65,0.001,<50ms,mMTC
+Industry 4.0,8,"IoT (LTE-M, NB-IoT)",Sunday,10,6,0.001,<50ms,mMTC
+IoT Devices,8,"IoT (LTE-M, NB-IoT)",Thursday,23,7,0.01,<300ms,mMTC
+IoT Devices,0,"IoT (LTE-M, NB-IoT)",Thursday,10,70,0.01,<300ms,mMTC
+IoT Devices,15,"IoT (LTE-M, NB-IoT)",Monday,19,4,0.01,<300ms,mMTC
+IoT Devices,15,"IoT (LTE-M, NB-IoT)",Friday,10,9,0.01,<300ms,mMTC
+IoT Devices,0,"IoT (LTE-M, NB-IoT)",Saturday,4,70,0.01,<300ms,mMTC
+Smart City & Home,4,"IoT (LTE-M, NB-IoT)",Thursday,5,65,0.01,<300ms,mMTC
+Industry 4.0,18,"IoT (LTE-M, NB-IoT)",Saturday,12,3,0.001,<50ms,mMTC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Sunday,17,2,1.00E-06,<10ms,URLLC
+Smart Transportation,17,"IoT (LTE-M, NB-IoT)",Saturday,9,7,0.01,<50ms,URLLC
+Smart Transportation,11,"IoT (LTE-M, NB-IoT)",Tuesday,10,3,0.01,<50ms,URLLC
+Industry 4.0,10,"IoT (LTE-M, NB-IoT)",Tuesday,5,3,1.00E-06,<10ms,URLLC
+Smart Transportation,13,"IoT (LTE-M, NB-IoT)",Tuesday,17,3,0.01,<50ms,URLLC
+Healthcare,3,"IoT (LTE-M, NB-IoT)",Wednesday,18,5,1.00E-06,<10ms,URLLC
+Smart Transportation,11,"IoT (LTE-M, NB-IoT)",Tuesday,14,9,0.01,<50ms,URLLC
+Smart Transportation,10,"IoT (LTE-M, NB-IoT)",Thursday,17,7,0.01,<50ms,URLLC
+Healthcare,7,"IoT (LTE-M, NB-IoT)",Wednesday,13,8,1.00E-06,<10ms,URLLC
+Healthcare,6,"IoT (LTE-M, NB-IoT)",Thursday,9,7,1.00E-06,<10ms,URLLC
+Public Safety/E911,6,"IoT (LTE-M, NB-IoT)",Thursday,14,3,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,13,LTE/5G,Sunday,10,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,3,LTE/5G,Friday,23,69,1.00E-06,<10ms,URLLC
+Industry 4.0,3,"IoT (LTE-M, NB-IoT)",Friday,12,69,1.00E-06,<10ms,URLLC
+Smart Transportation,17,"IoT (LTE-M, NB-IoT)",Friday,8,66,0.01,<50ms,URLLC
+Smart Transportation,6,"IoT (LTE-M, NB-IoT)",Friday,1,1,0.01,<50ms,URLLC
+Healthcare,11,"IoT (LTE-M, NB-IoT)",Sunday,10,1,1.00E-06,<10ms,URLLC
+Healthcare,20,"IoT (LTE-M, NB-IoT)",Thursday,8,5,1.00E-06,<10ms,URLLC
+Smart Transportation,14,"IoT (LTE-M, NB-IoT)",Sunday,19,70,0.01,<50ms,URLLC
+Smart Transportation,17,"IoT (LTE-M, NB-IoT)",Saturday,9,66,0.01,<50ms,URLLC
+AR/VR/Gaming,7,LTE/5G,Monday,8,9,1.00E-06,<10ms,URLLC
+Public Safety/E911,12,"IoT (LTE-M, NB-IoT)",Thursday,17,5,1.00E-06,<10ms,URLLC
+Industry 4.0,11,"IoT (LTE-M, NB-IoT)",Friday,2,70,1.00E-06,<10ms,URLLC
+Industry 4.0,5,"IoT (LTE-M, NB-IoT)",Sunday,19,8,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,20,LTE/5G,Tuesday,11,8,1.00E-06,<10ms,URLLC
+Smart Transportation,8,"IoT (LTE-M, NB-IoT)",Thursday,8,5,0.01,<50ms,URLLC
+Healthcare,17,"IoT (LTE-M, NB-IoT)",Wednesday,23,2,1.00E-06,<10ms,URLLC
+Public Safety/E911,18,"IoT (LTE-M, NB-IoT)",Thursday,8,2,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,19,LTE/5G,Monday,9,65,1.00E-06,<10ms,URLLC
+Public Safety/E911,1,"IoT (LTE-M, NB-IoT)",Saturday,3,3,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,17,LTE/5G,Friday,5,2,1.00E-06,<10ms,URLLC
+Healthcare,9,"IoT (LTE-M, NB-IoT)",Thursday,9,5,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,13,LTE/5G,Sunday,6,7,1.00E-06,<10ms,URLLC
+Smart Transportation,14,"IoT (LTE-M, NB-IoT)",Monday,9,9,0.01,<50ms,URLLC
+Public Safety/E911,10,"IoT (LTE-M, NB-IoT)",Sunday,8,69,1.00E-06,<10ms,URLLC
+Industry 4.0,5,"IoT (LTE-M, NB-IoT)",Wednesday,12,9,1.00E-06,<10ms,URLLC
+Smart Transportation,5,"IoT (LTE-M, NB-IoT)",Thursday,15,7,0.01,<50ms,URLLC
+Healthcare,19,"IoT (LTE-M, NB-IoT)",Friday,19,65,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,20,LTE/5G,Thursday,2,70,1.00E-06,<10ms,URLLC
+Public Safety/E911,20,"IoT (LTE-M, NB-IoT)",Sunday,9,7,1.00E-06,<10ms,URLLC
+Smart Transportation,14,"IoT (LTE-M, NB-IoT)",Thursday,22,7,0.01,<50ms,URLLC
+AR/VR/Gaming,19,LTE/5G,Friday,23,5,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,17,LTE/5G,Monday,13,7,1.00E-06,<10ms,URLLC
+Healthcare,5,"IoT (LTE-M, NB-IoT)",Wednesday,14,8,1.00E-06,<10ms,URLLC
+Healthcare,13,"IoT (LTE-M, NB-IoT)",Wednesday,20,6,1.00E-06,<10ms,URLLC
+Industry 4.0,12,"IoT (LTE-M, NB-IoT)",Saturday,7,8,1.00E-06,<10ms,URLLC
+Smart Transportation,14,"IoT (LTE-M, NB-IoT)",Sunday,13,7,0.01,<50ms,URLLC
+Healthcare,19,"IoT (LTE-M, NB-IoT)",Saturday,22,6,1.00E-06,<10ms,URLLC
+Healthcare,18,"IoT (LTE-M, NB-IoT)",Tuesday,9,2,1.00E-06,<10ms,URLLC
+Healthcare,18,"IoT (LTE-M, NB-IoT)",Wednesday,4,8,1.00E-06,<10ms,URLLC
+Healthcare,19,"IoT (LTE-M, NB-IoT)",Sunday,4,6,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,2,LTE/5G,Saturday,7,4,1.00E-06,<10ms,URLLC
+Smart Transportation,18,"IoT (LTE-M, NB-IoT)",Thursday,16,3,0.01,<50ms,URLLC
+Smart Transportation,3,"IoT (LTE-M, NB-IoT)",Sunday,1,1,0.01,<50ms,URLLC
+Industry 4.0,12,"IoT (LTE-M, NB-IoT)",Friday,21,8,1.00E-06,<10ms,URLLC
+Industry 4.0,8,"IoT (LTE-M, NB-IoT)",Tuesday,2,8,1.00E-06,<10ms,URLLC
+Smart Transportation,1,"IoT (LTE-M, NB-IoT)",Thursday,11,8,0.01,<50ms,URLLC
+Industry 4.0,11,"IoT (LTE-M, NB-IoT)",Wednesday,12,3,1.00E-06,<10ms,URLLC
+Healthcare,17,"IoT (LTE-M, NB-IoT)",Monday,12,69,1.00E-06,<10ms,URLLC
+Smart Transportation,19,"IoT (LTE-M, NB-IoT)",Tuesday,3,66,0.01,<50ms,URLLC
+Public Safety/E911,5,"IoT (LTE-M, NB-IoT)",Saturday,14,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,11,LTE/5G,Thursday,11,9,1.00E-06,<10ms,URLLC
+Smart Transportation,2,"IoT (LTE-M, NB-IoT)",Monday,2,6,0.01,<50ms,URLLC
+Healthcare,13,"IoT (LTE-M, NB-IoT)",Friday,10,70,1.00E-06,<10ms,URLLC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Sunday,19,70,1.00E-06,<10ms,URLLC
+Healthcare,19,"IoT (LTE-M, NB-IoT)",Wednesday,11,66,1.00E-06,<10ms,URLLC
+Healthcare,16,"IoT (LTE-M, NB-IoT)",Sunday,23,9,1.00E-06,<10ms,URLLC
+Smart Transportation,2,"IoT (LTE-M, NB-IoT)",Wednesday,2,8,0.01,<50ms,URLLC
+Healthcare,2,"IoT (LTE-M, NB-IoT)",Monday,12,65,1.00E-06,<10ms,URLLC
+Public Safety/E911,11,"IoT (LTE-M, NB-IoT)",Saturday,8,65,1.00E-06,<10ms,URLLC
+Healthcare,8,"IoT (LTE-M, NB-IoT)",Thursday,1,4,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,1,LTE/5G,Saturday,10,7,1.00E-06,<10ms,URLLC
+Public Safety/E911,7,"IoT (LTE-M, NB-IoT)",Wednesday,15,2,1.00E-06,<10ms,URLLC
+Public Safety/E911,14,"IoT (LTE-M, NB-IoT)",Tuesday,18,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,12,LTE/5G,Friday,23,3,1.00E-06,<10ms,URLLC
+Public Safety/E911,20,"IoT (LTE-M, NB-IoT)",Thursday,5,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,14,LTE/5G,Monday,11,5,1.00E-06,<10ms,URLLC
+Industry 4.0,7,"IoT (LTE-M, NB-IoT)",Thursday,8,65,1.00E-06,<10ms,URLLC
+Healthcare,16,"IoT (LTE-M, NB-IoT)",Saturday,7,3,1.00E-06,<10ms,URLLC
+Healthcare,3,"IoT (LTE-M, NB-IoT)",Saturday,18,6,1.00E-06,<10ms,URLLC
+Healthcare,8,"IoT (LTE-M, NB-IoT)",Monday,1,7,1.00E-06,<10ms,URLLC
+Public Safety/E911,16,"IoT (LTE-M, NB-IoT)",Tuesday,14,9,1.00E-06,<10ms,URLLC
+Industry 4.0,15,"IoT (LTE-M, NB-IoT)",Wednesday,19,69,1.00E-06,<10ms,URLLC
+Industry 4.0,16,"IoT (LTE-M, NB-IoT)",Tuesday,7,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,16,LTE/5G,Saturday,3,9,1.00E-06,<10ms,URLLC
+Public Safety/E911,15,"IoT (LTE-M, NB-IoT)",Tuesday,11,8,1.00E-06,<10ms,URLLC
+Public Safety/E911,19,"IoT (LTE-M, NB-IoT)",Monday,20,70,1.00E-06,<10ms,URLLC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Monday,14,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,11,LTE/5G,Tuesday,22,8,1.00E-06,<10ms,URLLC
+Public Safety/E911,10,"IoT (LTE-M, NB-IoT)",Tuesday,22,8,1.00E-06,<10ms,URLLC
+Healthcare,2,"IoT (LTE-M, NB-IoT)",Wednesday,4,9,1.00E-06,<10ms,URLLC
+Public Safety/E911,16,"IoT (LTE-M, NB-IoT)",Wednesday,9,66,1.00E-06,<10ms,URLLC
+Smart Transportation,7,"IoT (LTE-M, NB-IoT)",Thursday,18,70,0.01,<50ms,URLLC
+AR/VR/Gaming,3,LTE/5G,Sunday,4,9,1.00E-06,<10ms,URLLC
+Industry 4.0,10,"IoT (LTE-M, NB-IoT)",Monday,2,66,1.00E-06,<10ms,URLLC
+Smart Transportation,15,"IoT (LTE-M, NB-IoT)",Monday,12,7,0.01,<50ms,URLLC
+AR/VR/Gaming,14,LTE/5G,Wednesday,11,9,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,1,LTE/5G,Tuesday,8,1,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,11,LTE/5G,Thursday,5,8,1.00E-06,<10ms,URLLC
+Healthcare,15,"IoT (LTE-M, NB-IoT)",Monday,10,4,1.00E-06,<10ms,URLLC
+Healthcare,1,"IoT (LTE-M, NB-IoT)",Thursday,15,8,1.00E-06,<10ms,URLLC
+Industry 4.0,20,"IoT (LTE-M, NB-IoT)",Thursday,23,65,1.00E-06,<10ms,URLLC
+Healthcare,7,"IoT (LTE-M, NB-IoT)",Wednesday,7,2,1.00E-06,<10ms,URLLC
+Smart Transportation,1,"IoT (LTE-M, NB-IoT)",Sunday,9,4,0.01,<50ms,URLLC
+Healthcare,5,"IoT (LTE-M, NB-IoT)",Wednesday,21,69,1.00E-06,<10ms,URLLC
+Industry 4.0,13,"IoT (LTE-M, NB-IoT)",Thursday,11,6,1.00E-06,<10ms,URLLC
+Public Safety/E911,17,"IoT (LTE-M, NB-IoT)",Monday,10,6,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,5,LTE/5G,Monday,6,65,1.00E-06,<10ms,URLLC
+Public Safety/E911,19,"IoT (LTE-M, NB-IoT)",Monday,14,70,1.00E-06,<10ms,URLLC
+Smart Transportation,3,"IoT (LTE-M, NB-IoT)",Saturday,14,6,0.01,<50ms,URLLC
+Smart Transportation,6,"IoT (LTE-M, NB-IoT)",Sunday,21,70,0.01,<50ms,URLLC
+Smart Transportation,5,"IoT (LTE-M, NB-IoT)",Sunday,11,6,0.01,<50ms,URLLC
+Public Safety/E911,3,"IoT (LTE-M, NB-IoT)",Monday,12,1,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,2,LTE/5G,Wednesday,20,70,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,18,LTE/5G,Sunday,9,65,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,1,LTE/5G,Thursday,5,4,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,19,LTE/5G,Tuesday,11,7,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,5,LTE/5G,Friday,10,6,1.00E-06,<10ms,URLLC
+Industry 4.0,19,"IoT (LTE-M, NB-IoT)",Monday,11,9,1.00E-06,<10ms,URLLC
+Healthcare,6,"IoT (LTE-M, NB-IoT)",Saturday,18,6,1.00E-06,<10ms,URLLC
+Public Safety/E911,19,"IoT (LTE-M, NB-IoT)",Wednesday,15,2,1.00E-06,<10ms,URLLC
+Healthcare,17,"IoT (LTE-M, NB-IoT)",Saturday,19,66,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,18,LTE/5G,Friday,11,4,1.00E-06,<10ms,URLLC
+Smart Transportation,2,"IoT (LTE-M, NB-IoT)",Sunday,5,6,0.01,<50ms,URLLC
+Healthcare,1,"IoT (LTE-M, NB-IoT)",Saturday,1,69,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,5,LTE/5G,Tuesday,1,66,1.00E-06,<10ms,URLLC
+Smart Transportation,18,"IoT (LTE-M, NB-IoT)",Thursday,17,6,0.01,<50ms,URLLC
+Industry 4.0,7,"IoT (LTE-M, NB-IoT)",Thursday,18,2,1.00E-06,<10ms,URLLC
+Industry 4.0,3,"IoT (LTE-M, NB-IoT)",Wednesday,3,4,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,8,LTE/5G,Thursday,20,3,1.00E-06,<10ms,URLLC
+Industry 4.0,8,"IoT (LTE-M, NB-IoT)",Saturday,13,70,1.00E-06,<10ms,URLLC
+Industry 4.0,16,"IoT (LTE-M, NB-IoT)",Friday,2,6,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,8,LTE/5G,Thursday,2,69,1.00E-06,<10ms,URLLC
+Healthcare,20,"IoT (LTE-M, NB-IoT)",Sunday,18,2,1.00E-06,<10ms,URLLC
+Smart Transportation,20,"IoT (LTE-M, NB-IoT)",Saturday,2,1,0.01,<50ms,URLLC
+Healthcare,11,"IoT (LTE-M, NB-IoT)",Friday,18,3,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,12,LTE/5G,Tuesday,14,1,1.00E-06,<10ms,URLLC
+Healthcare,14,"IoT (LTE-M, NB-IoT)",Wednesday,7,65,1.00E-06,<10ms,URLLC
+Industry 4.0,6,"IoT (LTE-M, NB-IoT)",Thursday,13,1,1.00E-06,<10ms,URLLC
+Healthcare,17,"IoT (LTE-M, NB-IoT)",Thursday,13,69,1.00E-06,<10ms,URLLC
+Public Safety/E911,8,"IoT (LTE-M, NB-IoT)",Tuesday,15,4,1.00E-06,<10ms,URLLC
+Industry 4.0,11,"IoT (LTE-M, NB-IoT)",Tuesday,16,69,1.00E-06,<10ms,URLLC
+Smart Transportation,11,"IoT (LTE-M, NB-IoT)",Tuesday,10,65,0.01,<50ms,URLLC
+Industry 4.0,8,"IoT (LTE-M, NB-IoT)",Sunday,22,7,1.00E-06,<10ms,URLLC
+Healthcare,12,"IoT (LTE-M, NB-IoT)",Thursday,21,4,1.00E-06,<10ms,URLLC
+AR/VR/Gaming,14,LTE/5G,Wednesday,12,9,1.00E-06,<10ms,URLLC
+Smart Transportation,4,"IoT (LTE-M, NB-IoT)",Monday,8,8,0.01,<50ms,URLLC
+AR/VR/Gaming,10,LTE/5G,Sunday,13,3,1.00E-06,<10ms,URLLC
+Smart Transportation,18,"IoT (LTE-M, NB-IoT)",Wednesday,9,9,0.01,<50ms,URLLC
+AR/VR/Gaming,14,LTE/5G,Wednesday,23,69,1.00E-06,<10ms,URLLC
